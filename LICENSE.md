@@ -5,9 +5,9 @@ Copyright © 2026 emilkup
 | Files | License |
 | --- | --- |
 | Python and OpenSCAD source (`.py`, `.scad`) | [MIT](LICENSES/MIT.txt) |
-| 3D designs and model files (`.stl`, `.step`), renders (`.png`) and original documentation | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) |
+| 3D designs and model files (`.stl`, `.step`), renders and photos (`.png`, `.jpg`) and original documentation | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) |
 
-For a shared model or render, credit **emilkup**, link to the original project and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and indicate any changes.
+For a shared model or image, credit **emilkup**, link to the original project and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and indicate any changes.
 
 For example, link the model title to the original page when sharing this credit.
 

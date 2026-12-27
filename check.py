@@ -10,6 +10,12 @@ import trimesh
 ROOT = Path(__file__).resolve().parent
 # XYZ in print orientation. Also catch accidental changes of scale or wall thickness.
 PARTS = {
+    "filament-spool/spool-external.stl": (164, 164, 47.2, 61.537),
+    "filament-spool/spool-internal.stl": (164, 164, 32, 58.300),
+    "ams-lite-spool-adapters/adapter-78.5.stl": (77.922, 75.876, 52, 41.089),
+    "ams-lite-spool-adapters/adapter-79.5.stl": (78.915, 76.706, 52, 41.212),
+    "ams-lite-spool-adapters/fit-ring-78.5.stl": (77.922, 75.876, 1.16, 0.907),
+    "ams-lite-spool-adapters/fit-ring-79.5.stl": (78.915, 76.706, 1.16, 0.912),
     "modular-basket/basket-left.stl": (154.88, 154.88, 90.20, 86.251),
     "modular-basket/basket-center.stl": (162.18, 154.88, 90.20, 69.868),
     "modular-basket/basket-right.stl": (154.88, 154.88, 90.20, 86.252),
