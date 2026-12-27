@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+*.gcode
+*.gcode.3mf
+*.3mf
+*.blend*
+*.bak
+*.zip
